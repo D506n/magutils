@@ -3,7 +3,7 @@ from asyncio import Lock
 from logging import getLogger
 from typing import Literal, Optional, Self, TypedDict, cast
 
-import orjson
+import meteorjson as orjson
 from httpx import URL, AsyncClient, Response
 
 from .helpers import QHookRunner

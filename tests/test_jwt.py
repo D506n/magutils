@@ -5,7 +5,7 @@ import os
 import time
 from unittest.mock import patch, MagicMock
 import pytest
-import orjson
+import meteorjson as orjson
 from magutils.jwt import (
     jwt_encode,
     jwt_decode,

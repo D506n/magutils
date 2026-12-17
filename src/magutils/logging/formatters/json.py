@@ -4,7 +4,7 @@ from traceback import extract_tb
 from typing import Optional
 from zoneinfo import ZoneInfo
 
-import orjson
+import meteorjson as orjson
 
 from . import defaults as DEF
 from .base import BaseFormatter

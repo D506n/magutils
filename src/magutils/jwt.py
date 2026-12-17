@@ -6,7 +6,7 @@ import time
 from logging import getLogger
 from typing import Optional, TypedDict
 
-import orjson
+import meteorjson as orjson
 
 logger = getLogger(__name__)
 

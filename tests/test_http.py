@@ -2,7 +2,7 @@ import base64
 from unittest.mock import AsyncMock, MagicMock, patch
 
 import httpx
-import orjson
+import meteorjson as orjson
 import pytest
 from aiolimiter import AsyncLimiter
 from httpx import USE_CLIENT_DEFAULT

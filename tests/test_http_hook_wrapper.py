@@ -1,7 +1,7 @@
 """HTTP-хуки выполняются внутри функции базового Runner."""
 
 import httpx
-import orjson
+import meteorjson as orjson
 import pytest
 
 from src.magutils.http.helpers import QHookRunner

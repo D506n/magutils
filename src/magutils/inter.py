@@ -2,7 +2,7 @@ from logging import getLogger
 from pathlib import Path
 from typing import Callable, Optional
 
-import orjson
+import meteorjson as orjson
 import yaml
 from babel.plural import to_python
 

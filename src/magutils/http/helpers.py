@@ -2,7 +2,7 @@ from functools import partial
 from logging import getLogger
 from typing import Optional
 
-import orjson
+import meteorjson as orjson
 
 from ..star.starlark import BaseCTX, Runner
 

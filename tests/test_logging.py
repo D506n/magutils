@@ -6,7 +6,7 @@ import pytest
 from logging import getLogger, LogRecord
 import re
 from functools import partial
-import orjson
+import meteorjson as orjson
 from contextlib import contextmanager
 from contextvars import Token
 from src.magutils.logging.handlers import BaseAsyncHandler, AsyncConsoleHandler, AsyncFileHandler, RawQueueHandler
