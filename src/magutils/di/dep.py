@@ -1,5 +1,6 @@
 import asyncio as aio
 from dataclasses import dataclass, field
+from functools import wraps
 from inspect import (
     isasyncgenfunction,
     iscoroutinefunction,
@@ -117,6 +118,7 @@ async def __close_gens(func, gens, agens):
 
 
 def inject(func: Callable[..., Awaitable[Any]]):
+    @wraps(func)
     async def async_inject_deps(*args, **kw):
         gens = []
         agens = []
